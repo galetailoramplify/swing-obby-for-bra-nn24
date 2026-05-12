@@ -1,4 +1,4 @@
-#  
+#  automatic Scripts for swing obby for brainrots is the best swing obby for brainrots Script, featuring auto-collect and aimbot. Safe and powerful for
 
 
 
